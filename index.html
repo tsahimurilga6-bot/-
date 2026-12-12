@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Шинэ байрны найрын урилга</title>
+<meta name="claude:search" content="Монгол хээтэй, тансаг алтан хөдөлгөөнт шинэ байрны найрын урилга. Хуудсуудыг дарж эсвэл шудран үзнэ. Алтан хүрээ, гялалзах бичиг, хөвөх тоосонцортой.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Great+Vibes&family=Lora:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ivory:#f8efdc;--gold:#d8b468;--shine:#fff1c4;--wine:#a11222;--wine2:#420309;--emerald:#0b4a3b;--navy:#14285a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--wine:#8c0e1d;--emerald:#083b2f;--navy:#0f1f47}}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{background:var(--wine2);color:var(--ivory);font:500 21px/1.55 "Cormorant Garamond",Georgia,serif;text-align:center}
+#app{position:relative;height:100%;max-width:480px;margin:auto;overflow:hidden;cursor:pointer;touch-action:none}
+section{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;padding:50px 40px 80px;opacity:0;visibility:hidden;transition:1.2s}
+section.on{opacity:1;visibility:visible}
+section::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);border-radius:220px 220px 6px 6px;box-shadow:inset 0 0 0 6px #0000,inset 0 0 0 7px #d8b46866}
+section.on>*{animation:rise 1.4s ease both}
+section.on>:nth-child(2){animation-delay:.4s}section.on>:nth-child(3){animation-delay:.8s}section.on>:nth-child(4){animation-delay:1.2s}
+@keyframes rise{from{opacity:0;translate:0 18px}}
+.p1{background:radial-gradient(circle at 50% 35%,var(--wine),var(--wine2))}
+.p2{background:radial-gradient(circle at 50% 35%,var(--navy),#050a1c)}
+.p3{background:radial-gradient(circle at 50% 35%,var(--emerald),#021912)}
+.p4{background:radial-gradient(circle at 50% 35%,var(--wine),var(--wine2))}
+h1,h2,.big{font-weight:600;line-height:1.15;background:linear-gradient(100deg,var(--gold) 38%,var(--shine) 50%,var(--gold) 62%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+section.on h1,section.on h2,section.on .big{animation:rise 1.4s ease both,shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+h1{font-size:2.6rem}h2{font-size:1.9rem}.big{font-size:8.5rem}
+.card{border-block:1px solid var(--gold);padding:22px 0}
+.seal{width:96px;height:96px;rotate:45deg;border:1px solid var(--gold);padding:8px;margin-bottom:20px}
+.seal i{display:block;height:100%;border:4px double var(--gold);background:linear-gradient(var(--gold) 0 0) center/100% 1px no-repeat,linear-gradient(var(--gold) 0 0) center/1px 100% no-repeat}
+section.on .seal{animation:fade 2s both}
+@keyframes fade{from{opacity:0}}
+.bit{position:absolute;bottom:-6px;width:3px;height:3px;border-radius:50%;background:var(--shine);z-index:2;pointer-events:none;animation:float linear infinite}
+@keyframes float{50%{opacity:.7}to{opacity:0;translate:20px -100vh}}
+nav{position:absolute;z-index:3;bottom:28px;left:0;right:0;display:flex;justify-content:center}
+nav button{width:28px;height:28px;background:none;border:0;cursor:pointer}
+nav button::before{content:"";display:block;width:6px;height:6px;margin:auto;border:1px solid var(--gold);rotate:45deg}
+nav .cur::before{background:var(--gold)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.p1{gap:8px;color:#fff1bd;text-shadow:0 2px 6px #0008}
+.p1::before{border-color:#ffe28a}
+.name{font:400 3.6rem/1.4 "Great Vibes","Cormorant Garamond",cursive;color:#ffe28a;overflow-wrap:anywhere;padding:0 10px}
+section.on .name{animation:write 3s .6s linear both}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.env{position:relative;flex:none;width:100%;max-width:340px;aspect-ratio:3/2;margin-top:70px;perspective:900px;text-shadow:none}
+section.on .env{animation:rise 1.4s 1s ease both}
+.env>*{position:absolute}
+.back,.front{inset:0;border-radius:8px}
+.back{background:#e9e2d0;box-shadow:0 20px 40px #0026168c}
+.front{z-index:2;background:#fffdf7;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);box-shadow:inset 0 0 0 5px #d8b468}
+.letter{z-index:1;left:8%;right:8%;top:6%;height:86%;background:#fff;border:3px double #c9a04a;color:#a57a1f;font-size:1.5rem;padding-top:14px;transition:translate 1s .8s}
+.flap{z-index:3;left:0;right:0;top:0;height:58%;transform-origin:top;background:linear-gradient(#fff,#f1e9d6);clip-path:polygon(0 0,100% 0,50% 100%);transition:transform .8s,z-index 0s .4s}
+.wax{z-index:4;left:calc(50% - 52px);top:calc(58% - 52px);width:104px;height:104px;border-radius:46% 54% 50% 50%/52% 48% 52% 48%;border:0;cursor:pointer;color:#5a3a00;font:600 1.05rem/1.2 "Cormorant Garamond",Georgia,serif;background:radial-gradient(circle at 35% 30%,#fff0b0,#e0ac35 55%,#a97412);box-shadow:0 4px 10px #0005,inset 0 0 0 7px #c8932588;transition:.5s;animation:beat 2s ease-in-out infinite}
+@keyframes beat{50%{scale:1.1}}
+.open .wax{opacity:0;scale:1.6;animation:none;pointer-events:none}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .letter{translate:0 -60%}
+.p5{background:radial-gradient(circle at 50% 35%,var(--navy),#050a1c)}
+.p6{background:radial-gradient(circle at 50% 35%,var(--emerald),#021912)}
+.invite{font-size:1.65rem;line-height:1.7}
+.btn{display:block;width:100%;padding:14px 18px;border-radius:40px;border:1px solid var(--shine);background:linear-gradient(120deg,#c2932f,#ffe9a8,#c2932f);color:#3d2700;font:600 1.15rem "Cormorant Garamond",Georgia,serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:var(--ivory);border-color:var(--gold)}
+.btn:disabled{opacity:.5}
+.back{border:2px solid #d8b468;background:repeating-linear-gradient(45deg,#c99d3f 0 2px,#0000 2px 12px),repeating-linear-gradient(-45deg,#c99d3f 0 2px,#e9cf8c 2px 12px)}
+.front{background:linear-gradient(to top right,#0000 49.6%,#d8b468 50%,#0000 50.6%) left bottom/50% 55% no-repeat,linear-gradient(to top left,#0000 49.6%,#d8b468 50%,#0000 50.6%) right bottom/50% 55% no-repeat,linear-gradient(160deg,#fffefa,#f3e8cc);box-shadow:inset 0 0 0 2px #c9a04a,inset 0 0 0 7px #fffaf0,inset 0 0 0 8px #d8b468}
+.flap{background:linear-gradient(#fffdf6,#ead9ab);filter:drop-shadow(0 3px 0 #c9a04a)}
+.letter{font:400 2.1rem/1.35 "Great Vibes",cursive;color:#96670f;background:radial-gradient(#fff,#fbf0d2);border:6px double #c9a04a;border-radius:90px 90px 4px 4px;padding-top:18px}
+.wax{outline:1px dashed #7a5208;outline-offset:-12px}
+.open .letter{translate:0 -75%}
+#app section{background:radial-gradient(circle at 50% 35%,var(--wine),var(--wine2))}
+h1.title{font:400 5rem/1.3 "Great Vibes",cursive;padding:0 16px}
+.words{font:400 2.3rem/1.5 "Great Vibes",cursive;color:var(--shine)}
+.words span{display:inline-block;opacity:0}
+.on .words span{animation:flow .9s ease both}
+@keyframes flow{from{opacity:0;translate:-24px 16px;filter:blur(6px)}to{opacity:1}}
+.date{font-size:2.8rem;font-weight:600;line-height:1.2;color:var(--shine)}
+.date b{display:block;font-size:9rem;line-height:1.1;color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.words span{opacity:1}}
+section.on .name{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{translate:0 -8px;scale:1.06;text-shadow:0 0 22px #ffe28a}}
+.words.sub{font-size:2rem}
+#left b{display:block;font-size:4rem;line-height:1.1;color:var(--gold)}
+.words .one{display:block;white-space:nowrap;font-size:min(1.85rem,7.2vw);color:var(--gold)}
+.letter{font-size:min(1.7rem,6.4vw);white-space:nowrap;padding-top:26px}
+.p6 .card{font:italic 500 1.7rem/2 Lora,Georgia,serif;color:var(--shine);width:100%}
+.count{display:flex;justify-content:center;gap:16px;font-size:.95rem;font-variant-numeric:tabular-nums}
+.count b{display:block;font-size:2.1rem;color:var(--gold)}
+#left b{font-size:2.1rem}
+.date b{font-size:7rem}
+.words:not(.sub){font-size:min(1.85rem,7.2vw);color:var(--ivory)}
+.words .one{font-size:inherit;color:#ffbf2e}
+.words:not(.sub){font:italic 600 min(2.1rem,8vw)/1.5 "Cormorant Garamond",Georgia,serif}
+.p2{padding-inline:28px}
+.letter{font-size:min(2.5rem,9.5vw);line-height:1.2;padding-top:22px}
+.hint{font-size:1.05rem;opacity:0}
+section.on .hint{animation:none}
+section.on .env.open+.hint{animation:rise 1s 1.8s both;opacity:1}
+#sound{position:absolute;z-index:5;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:#0004;cursor:pointer;font-size:18px}
+#sound[hidden]{display:none}
+#next{position:absolute;z-index:5;right:24px;bottom:48px;padding:9px 18px;border-radius:30px;border:1px solid var(--gold);background:#0005;color:var(--shine);font:600 1.05rem "Cormorant Garamond",Georgia,serif;cursor:pointer}
+nav{bottom:14px}
+#app section{padding-bottom:108px}
+#next{font:italic 500 .92rem Lora,Georgia,serif;padding:7px 14px;transition:opacity .8s 1.6s,visibility 0s 1.6s;animation:nudge 1.6s ease-in-out infinite}
+#next.wait{opacity:0;visibility:hidden;transition:none}
+@keyframes nudge{50%{translate:-6px -3px;scale:1.07;box-shadow:0 0 16px var(--gold)}}
+.toono{position:absolute;z-index:2;top:-52px;left:calc(50% - 65px);width:130px;height:130px;fill:none;stroke:var(--gold);stroke-width:4;opacity:.8;pointer-events:none;animation:turn 40s linear infinite}
+@keyframes turn{to{rotate:360deg}}
+.bit{width:4px;height:4px;box-shadow:0 0 6px var(--gold)}
+#sound{right:28px}
+#app section.p5{gap:12px;padding-top:80px}
+.wish{width:100%;display:flex;flex-direction:column;gap:10px}
+#wish{width:100%;resize:none;touch-action:auto;padding:12px 14px;border-radius:14px;border:1px solid var(--gold);background:#0004;color:var(--ivory);font:500 1.1rem/1.4 "Cormorant Garamond",Georgia,serif}
+#who{width:100%;flex:none;touch-action:auto;padding:11px 14px;border-radius:30px;border:1px solid var(--gold);background:#0004;color:var(--ivory);text-align:center;font:500 1.15rem "Cormorant Garamond",Georgia,serif}
+#app:has(.p5.on){touch-action:pan-y}
+#app section.p5{gap:10px;padding-top:60px;justify-content:safe center;overflow-y:auto;touch-action:pan-y}
+</style>
+</head>
+<body>
+<main id="app">
+  <svg class="toono" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" stroke-width="10"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30" stroke-width="6"/><path d="M100 100L100 14" transform="rotate(0 100 100)"/><path d="M100 100L100 14" transform="rotate(30 100 100)"/><path d="M100 100L100 14" transform="rotate(60 100 100)"/><path d="M100 100L100 14" transform="rotate(90 100 100)"/><path d="M100 100L100 14" transform="rotate(120 100 100)"/><path d="M100 100L100 14" transform="rotate(150 100 100)"/><path d="M100 100L100 14" transform="rotate(180 100 100)"/><path d="M100 100L100 14" transform="rotate(210 100 100)"/><path d="M100 100L100 14" transform="rotate(240 100 100)"/><path d="M100 100L100 14" transform="rotate(270 100 100)"/><path d="M100 100L100 14" transform="rotate(300 100 100)"/><path d="M100 100L100 14" transform="rotate(330 100 100)"/><path d="M70 100h60M100 70v60"/></svg>
+  <section class="p1">
+    <div class="name">Д.Энхбаяр</div>
+    <p class="words sub"><span style="animation-delay:0.8s">танд</span> <span style="animation-delay:1.3s">урилга</span> <span style="animation-delay:1.8s">ирлээ</span></p>
+    <div class="env">
+      <div class="back"></div>
+      <div class="letter">Шинэ байрны<br>цайллага</div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <button class="wax" id="wax">Дарж<br>нээнэ үү</button>
+    </div>
+  </section>
+
+  <section class="p2">
+    <h1 class="title">Урилга</h1>
+    <p class="words"><span style="animation-delay:1.0s">Эрхэм</span> <span style="animation-delay:1.3s">хүндэт</span> <span style="animation-delay:1.6s">таныг</span> <span style="animation-delay:1.9s">гэр</span> <span style="animation-delay:2.2s">бүлийн</span> <span style="animation-delay:2.5s">хамт</span> <span style="animation-delay:2.8s">бидний</span> <span style="animation-delay:3.1s" class="one">“Шинэ байрны цайллага-д”</span> <span style="animation-delay:4.0s">хүрэлцэн</span> <span style="animation-delay:4.3s">ирнэ</span> <span style="animation-delay:4.6s">үү</span> <span style="animation-delay:4.9s">хэмээн</span> <span style="animation-delay:5.2s">хүндэтгэн</span> <span style="animation-delay:5.5s">урьж</span> <span style="animation-delay:5.8s">байна.</span></p>
+  </section>
+
+  <section class="p3">
+    <h2>2027 оны</h2>
+    <div class="date">10-р сарын<br><b>15</b></div>
+    <p>билэгт сайн өдөр</p>
+    <p class="card" id="left"></p>
+  </section>
+
+  <section class="p4">
+    <h2>Байршил</h2>
+    <p class="card">Их Мандал хотхон<br>55-р байр, 1-р орц, 3 тоот</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%D0%98%D1%85+%D0%9C%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB+%D1%85%D0%BE%D1%82%D1%85%D0%BE%D0%BD+%D0%A3%D0%BB%D0%B0%D0%B0%D0%BD%D0%B1%D0%B0%D0%B0%D1%82%D0%B0%D1%80">Google Map дээр харах</a>
+  </section>
+
+  <section class="p5">
+    <h2>Хариу илгээх</h2>
+    <input id="who" maxlength="60" autocomplete="name" aria-label="Таны нэр" placeholder="Нэрээ бичнэ үү">
+    <button class="btn" data-answer="Урилга хүлээн авлаа, очно оо">Урилга хүлээн авлаа, очно оо</button>
+    <button class="btn alt" data-answer="Уучлаарай, амжихгүй">Уучлаарай, амжихгүй</button>
+    <p id="msg" role="status"></p>
+    <div class="wish">
+      <h2>Ерөөл илгээх</h2>
+      <textarea id="wish" rows="3" maxlength="500" aria-label="Ерөөл" placeholder="Ерөөлөө энд бичнэ үү…"></textarea>
+      <button class="btn" id="send">Ерөөл илгээх</button>
+      <p id="wmsg" role="status"></p>
+    </div>
+  </section>
+
+  <section class="p6">
+    <div class="seal" aria-hidden="true"><i></i></div>
+    <h2>Хүндэтгэн урьсан:</h2>
+    <p class="card">Г.Тэмүүлэн<br>С.Анударь<br>Т.Марал</p>
+  </section>
+
+  <audio id="music" src="duu.mp3" loop preload="auto"></audio>
+  <button id="sound" aria-label="Дуу асаах, унтраах" hidden>🔊</button>
+  <button id="next">Үргэлжлүүлэх →</button>
+  <nav id="nav"></nav>
+</main>
+<script>
+// Зочны нэр: холбоосын ард ?n=Нэр гэж бичнэ
+const guest = new URLSearchParams(location.search).get("n") || "Д.Энхбаяр";
+document.querySelector(".name").textContent = guest;
+document.getElementById("who").value = new URLSearchParams(location.search).get("n") || "";
+const app = document.getElementById("app"), nav = document.getElementById("nav");
+const pages = [...document.querySelectorAll("section")];
+let now = 0, x = 0, y = 0, swiped = false;
+function go(n) {
+  now = (n + pages.length) % pages.length;
+  document.getElementById("next").textContent = now === pages.length - 1 ? "← Дугтуй руу буцах" : "Үргэлжлүүлэх →";
+  if (now === 0) document.querySelector(".env").classList.remove("open");
+  document.getElementById("next").classList.toggle("wait", now === 0);
+  pages.forEach((p, i) => { p.classList.toggle("on", i === now); nav.children[i].classList.toggle("cur", i === now); });
+}
+pages.forEach((_, i) => {
+  const b = document.createElement("button");
+  b.setAttribute("aria-label", (i + 1) + "-р хуудас");
+  b.onclick = e => { e.stopPropagation(); go(i); };
+  nav.append(b);
+});
+app.onpointerdown = e => { x = e.clientX; y = e.clientY; swiped = false; };
+app.onpointerup = e => {
+  if (e.target.closest("input,textarea")) return;
+  const dx = e.clientX - x, dy = e.clientY - y;
+  const d = Math.abs(dx) > Math.abs(dy) ? dx : dy;
+  if (Math.abs(d) > 40) { swiped = true; if (now || env.classList.contains("open")) go(now + (d < 0 ? 1 : -1)); }
+};
+app.onclick = e => { if (!swiped && (now || env.classList.contains("open")) && !e.target.closest("a,button,input,textarea")) go(now + 1); };
+const answers = [...document.querySelectorAll("[data-answer]")], msg = document.getElementById("msg");
+answers.forEach(b => b.onclick = async () => {
+  const who = document.getElementById("who").value.trim();
+  if (!who) { msg.textContent = "Эхлээд нэрээ бичнэ үү."; return; }
+  answers.forEach(a => a.disabled = true);
+  msg.textContent = "Илгээж байна…";
+  try {
+    const r = await fetch("https://formspree.io/f/mqpqpwlg", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ зочин: who, хариу: b.dataset.answer })
+    });
+    if (!r.ok) throw new Error(r.status);
+    msg.textContent = "Баярлалаа, таны хариуг хүлээн авлаа.";
+  } catch (e) {
+    msg.textContent = "Илгээж чадсангүй. Дахин оролдоно уу.";
+    answers.forEach(a => a.disabled = false);
+  }
+});
+const env = document.querySelector(".env");
+document.getElementById("wax").onclick = e => {
+  e.stopPropagation();
+  env.classList.add("open");
+  document.getElementById("next").classList.remove("wait");
+  music.play().then(() => sound.hidden = false).catch(() => {});
+};
+const music = document.getElementById("music"), sound = document.getElementById("sound");
+sound.onclick = () => {
+  if (music.paused) music.play(); else music.pause();
+  sound.textContent = music.paused ? "🔇" : "🔊";
+};
+document.getElementById("next").onclick = () => {
+  if (now === 0 && !env.classList.contains("open")) document.getElementById("wax").click();
+  else go(now + 1);
+};
+const wish = document.getElementById("wish"), send = document.getElementById("send"), wmsg = document.getElementById("wmsg");
+send.onclick = async () => {
+  const text = wish.value.trim();
+  if (!text) { wmsg.textContent = "Ерөөлөө бичнэ үү."; return; }
+  send.disabled = true;
+  wmsg.textContent = "Илгээж байна…";
+  try {
+    const r = await fetch("https://formspree.io/f/mqpqpwlg", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ зочин: document.getElementById("who").value.trim() || guest, ерөөл: text })
+    });
+    if (!r.ok) throw new Error(r.status);
+    wish.value = "";
+    wmsg.textContent = "Сайхан ерөөлд баярлалаа!";
+  } catch (e) {
+    wmsg.textContent = "Илгээж чадсангүй. Дахин оролдоно уу.";
+  }
+  send.disabled = false;
+};
+document.onkeydown = e => { if (e.target.closest("input,textarea")) return; if (e.key === "ArrowRight") go(now + 1); if (e.key === "ArrowLeft") go(now - 1); };
+for (let i = 0; i < 32; i++) {
+  const c = document.createElement("i");
+  c.className = "bit";
+  c.style.cssText = `left:${Math.random()*100}%;animation-duration:${10+Math.random()*8}s;animation-delay:-${Math.random()*10}s`;
+  app.append(c);
+}
+const target = new Date("2027-10-15T00:00:00+08:00"), left = document.getElementById("left");
+function tick() {
+  const t = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  const parts = [[t / 86400, "өдөр"], [t / 3600 % 24, "цаг"], [t / 60 % 60, "минут"], [t % 60, "секунд"]];
+  left.innerHTML = "Цайллага хүртэл<div class='count'>" + parts.map(([v, n]) => `<span><b>${Math.floor(v)}</b>${n}</span>`).join("") + "</div>";
+}
+tick(); setInterval(tick, 1000);
+go(0);
+</script>
+</body>
+</html>
